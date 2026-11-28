@@ -1,8 +1,8 @@
 <x-guest-layout>
     <x-auth-session-status class="mb-4" :status="session('status')" />
 
-    <h2 class="text-lg font-bold" style="color: #0f2a63;">Masuk ke akun Anda</h2>
-    <p class="text-sm mb-5" style="color: #64749a;">Gunakan email dan password yang diberikan pemilik warung.</p>
+    <h2 class="text-lg font-bold" style="color: #0f3a35; font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-size: 1.35rem; letter-spacing: -0.01em;">Masuk ke akun Anda</h2>
+    <p class="text-sm mb-5" style="color: #5d7a74;">Gunakan email dan password yang diberikan pemilik warung.</p>
 
     <form method="POST" action="{{ route('login') }}">
         @csrf

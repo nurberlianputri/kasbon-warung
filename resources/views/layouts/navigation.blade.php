@@ -21,7 +21,7 @@
                 <div class="shrink-0 flex items-center">
                     <a href="{{ route('dashboard') }}" class="flex items-center gap-2">
                         <x-application-logo class="block h-9 w-9" />
-                        <span class="hidden lg:block font-extrabold text-lg" style="color: #0f2a63;">Kasbon Warung</span>
+                        <span class="hidden lg:block font-extrabold text-lg" style="color: #ffffff;">Kasbon Warung</span>
                     </a>
                 </div>
 
