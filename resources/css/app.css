@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===================================================
+   TEMA BIRU - Sistem Pencatatan Kasbon Warung
+   =================================================== */
+:root {
+    --biru-950: #0b1f4d;
+    --biru-900: #0f2a63;
+    --biru-800: #123a91;
+    --biru-700: #1747b8;
+    --biru-600: #1d5bd8;
+    --biru-500: #3b7bf0;
+    --biru-200: #c9dafb;
+    --biru-100: #e1ebfe;
+    --biru-50: #f0f5ff;
+    --latar: #f2f6fd;
+}
+
+/* Font */
+html body, button, input, select, textarea, optgroup {
+    font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif !important;
+}
+
+body {
+    background-color: var(--latar);
+    color: var(--biru-950);
+    -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--biru-200); }
+
+td, th { font-variant-numeric: tabular-nums; }
+
+/* Warna teks (abu-abu diganti abu kebiruan) */
+.text-gray-500 { color: #64749a; }
+.text-gray-600 { color: #4d5f86; }
+.text-gray-700 { color: #2f4170; }
+.text-gray-800 { color: var(--biru-900); }
+.text-gray-900 { color: var(--biru-950); }
+.text-indigo-600 { color: var(--biru-600); }
+
+/* Latar halaman */
+.bg-gray-100 { background-color: var(--latar); }
+
+/* Menu atas */
+nav.bg-white {
+    background-color: #fff;
+    border-bottom: 1px solid var(--biru-100);
+    box-shadow: 0 8px 24px -16px rgba(18, 58, 145, 0.35);
+}
+.border-indigo-400 { border-color: var(--biru-600); }
+.text-indigo-700 { color: var(--biru-700); }
+.bg-indigo-50 { background-color: var(--biru-50); }
+
+/* Judul halaman */
+header.bg-white {
+    background-color: #fff;
+    box-shadow: none;
+    border-bottom: 1px solid var(--biru-100);
+}
+header h2 {
+    position: relative;
+    padding-left: 16px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+}
+header h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 12%;
+    bottom: 12%;
+    width: 5px;
+    border-radius: 5px;
+    background: linear-gradient(180deg, var(--biru-500), var(--biru-700));
+}
+
+/* Kartu */
+.bg-white.shadow-sm {
+    border: 1px solid var(--biru-100);
+    box-shadow: 0 1px 2px rgba(15, 42, 99, 0.04), 0 14px 32px -18px rgba(18, 58, 145, 0.3);
+}
+@media (min-width: 640px) {
+    .sm\:rounded-lg { border-radius: 16px; }
+}
+
+/* Tabel */
+.bg-gray-50 { background-color: var(--biru-50); }
+thead th {
+    color: var(--biru-800);
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+.border-t { border-top-color: var(--biru-100); }
+tbody tr:hover { background-color: #f7faff; }
+
+/* Tombol utama */
+.bg-gray-800 {
+    background-color: var(--biru-600);
+    background-image: linear-gradient(135deg, #2f6ff0 0%, #1747b8 100%);
+    border-radius: 10px;
+    box-shadow: 0 8px 16px -8px rgba(23, 71, 184, 0.6);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.hover\:bg-gray-700:hover,
+.focus\:bg-gray-700:focus {
+    background-color: var(--biru-700);
+    background-image: linear-gradient(135deg, #3b7bf0 0%, #123a91 100%);
+    transform: translateY(-1px);
+}
+.active\:bg-gray-900:active {
+    background-color: var(--biru-800);
+    background-image: none;
+    transform: none;
+}
+
+/* Isian formulir */
+.border-gray-300 { border-color: #cbd7ef; }
+input:focus, select:focus, textarea:focus {
+    border-color: var(--biru-500) !important;
+    box-shadow: 0 0 0 3px rgba(59, 123, 240, 0.2) !important;
+    outline: none !important;
+}
+input.rounded-md, select.rounded-md { border-radius: 10px; }
+input[type='checkbox'] { accent-color: var(--biru-600); color: var(--biru-600); }
